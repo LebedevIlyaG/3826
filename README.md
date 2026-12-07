@@ -16,7 +16,7 @@
 Настройка git на компьютерах в 338: git config --global http.proxy http://userName:password@proxy.unn.ru:8080
 
 Подключиться к конференции для практики: 
-https://my.mts-link.ru/j/unn/programming
+https://my.mts-link.ru/j/unn/29573413530
 
 Идентификатор конференции: 788 2332 1031
 Код доступа: xNPV17
